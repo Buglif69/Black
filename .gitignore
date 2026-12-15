@@ -8,3 +8,4 @@ ugc_pack/pack2/final/
 ugc_pack/pack2/spots/
 *.mp4
 *.zip
+ugc_pack/pack2/*.zip

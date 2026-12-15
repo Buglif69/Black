@@ -36,9 +36,10 @@ def text_size(draw, text, f):
     return box[2] - box[0], box[3] - box[1]
 
 
-def draw_centered(draw, y, text, f, fill, canvas_w=CANVAS_W):
+def draw_centered(draw, y, text, f, fill, canvas_w=CANVAS_W, stroke=0):
     w, h = text_size(draw, text, f)
-    draw.text(((canvas_w - w) / 2, y), text, font=f, fill=fill)
+    draw.text(((canvas_w - w) / 2, y), text, font=f, fill=fill,
+              stroke_width=stroke, stroke_fill=(0, 0, 0, 255))
     return h
 
 
@@ -47,7 +48,10 @@ def add_gradient(img, at_top, height=420):
     grad = Image.new("L", (1, height), 0)
     for y in range(height):
         frac = y / height
-        alpha = int(180 * (1 - frac)) if at_top else int(180 * frac)
+        if at_top:  # hold dark behind hook + subline, then feather out
+            alpha = 215 if frac < 0.6 else int(215 * (1 - (frac - 0.6) / 0.4))
+        else:
+            alpha = int(180 * frac)
         grad.putpixel((0, y), alpha)
     grad = grad.resize((CANVAS_W, height))
     black = Image.new("RGBA", (CANVAS_W, height), (0, 0, 0, 255))
@@ -58,7 +62,7 @@ def add_gradient(img, at_top, height=420):
 
 def build_overlay(hook, subline, cta, out_path, footer=FOOTER_LINE, brand=BRAND_LINE):
     img = Image.new("RGBA", (CANVAS_W, CANVAS_H), (0, 0, 0, 0))
-    add_gradient(img, at_top=True, height=460)
+    add_gradient(img, at_top=True, height=700)
     add_gradient(img, at_top=False, height=380)
     draw = ImageDraw.Draw(img)
 
@@ -81,7 +85,7 @@ def build_overlay(hook, subline, cta, out_path, footer=FOOTER_LINE, brand=BRAND_
     y += 20
     sub_font = font(FONT_BOLD, 46)
     for line in wrap_text(subline, 30):
-        y += draw_centered(draw, y, line, sub_font, RED) + 10
+        y += draw_centered(draw, y, line, sub_font, RED, stroke=3) + 10
 
     # 5. CTA pill, ~150px from bottom
     cta_font = font(FONT_BOLD, 44)

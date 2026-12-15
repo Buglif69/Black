@@ -45,7 +45,7 @@ _ec.SSL_CTX = _ctx
 
 
 async def gen_one(text, out_mp3, voice=VOICE, rate=RATE):
-    communicate = edge_tts.Communicate(text, voice, rate=rate)
+    communicate = edge_tts.Communicate(text, voice, rate=rate, boundary="WordBoundary")
     words = []
     with open(out_mp3, "wb") as f:
         async for chunk in communicate.stream():
