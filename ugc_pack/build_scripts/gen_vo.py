@@ -35,15 +35,13 @@ import edge_tts.communicate as _ec
 VOICE = "en-AU-WilliamNeural"
 RATE = "+2%"
 
-# Sandboxed build environments sometimes fail edge-tts's cert check with a
-# self-signed-cert error even though the connection itself is fine. This
-# patches the module-level SSL context edge-tts uses internally. Safe to
-# leave in place everywhere else — it's a no-op when the system cert store
-# already validates fine.
+# Use the environment's CA bundle (e.g. an HTTPS-inspecting proxy) while
+# keeping certificate verification ON.
 _ctx = ssl.create_default_context()
-_ctx.check_hostname = False
-_ctx.verify_mode = ssl.CERT_NONE
-_ec._SSL_CTX = _ctx
+for _ca in (os.environ.get("SSL_CERT_FILE"), "/root/.ccr/ca-bundle.crt"):
+    if _ca and os.path.exists(_ca):
+        _ctx.load_verify_locations(_ca)
+_ec.SSL_CTX = _ctx
 
 
 async def gen_one(text, out_mp3, voice=VOICE, rate=RATE):

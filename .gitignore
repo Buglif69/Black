@@ -2,3 +2,9 @@ ugc_pack/raw/
 ugc_pack/build/
 ugc_pack/final/
 __pycache__/
+ugc_pack/pack2/src/
+ugc_pack/pack2/build/
+ugc_pack/pack2/final/
+ugc_pack/pack2/spots/
+*.mp4
+*.zip
