@@ -1,0 +1,71 @@
+{
+ "pack_name": "SAB Pack 3",
+ "clips": [
+  {
+   "type": "video",
+   "source": "pack3/raw/IMG_1121.mov",
+   "trim_start": "00:00:00",
+   "trim_end": "00:00:11",
+   "key": "P3_termite_swarm",
+   "hook": "THESE AREN'T FLYING ANTS",
+   "subline": "Termite swarmers in a window track.",
+   "cta": "FREE INSPECTION",
+   "vo_script": "These aren't flying ants. They're termite swarmers, out on humid nights looking for a new place to nest. See them inside? Keep a few in a jar and get us out to inspect.",
+   "caption": "Swarm season is here in Brisbane 🐜 Termite swarmers pile up in window tracks and around lights after a humid evening. Piles of dropped wings mean a colony is close by. Don't spray them. Bag a few as a sample and call (07) 3113 9666 for a termite inspection. #SlugABug #PestControlBrisbane #BrisbaneLife #PestTips",
+   "schedule_date": "2026-12-22",
+   "schedule_time": "18:00:00",
+   "networks": {
+    "facebook": true,
+    "instagram": true,
+    "tiktok": true,
+    "youtube": true,
+    "gbp": false,
+    "linkedin": false
+   }
+  },
+  {
+   "type": "video",
+   "source": "pack3/src/cockroach_spotting.mp4",
+   "trim_start": "00:00:00",
+   "trim_end": "00:01:00",
+   "key": "P3_cockroach_spotting",
+   "hook": "THOSE DOTS AREN'T DIRT",
+   "subline": "Cockroach droppings round a downlight.",
+   "cta": "BOOK A TREATMENT",
+   "vo_script": "Those little dots around the downlight aren't dirt. They're cockroach droppings, and they mean roaches are living in the ceiling above. Gel bait where they hide clears them out.",
+   "caption": "Remember the dots on this ceiling? 👀 That speckling around downlights is cockroach droppings. They hide in the warm gap above the light and come out at night. We treat where they live, not just where you see them. Book: (07) 3113 9666 #SlugABug #PestControlBrisbane #BrisbaneLife #PestTips",
+   "schedule_date": "2027-01-12",
+   "schedule_time": "18:00:00",
+   "networks": {
+    "facebook": true,
+    "instagram": true,
+    "tiktok": true,
+    "youtube": true,
+    "gbp": false,
+    "linkedin": false
+   }
+  },
+  {
+   "type": "video",
+   "source": "pack3/src/termite_tree.mp4",
+   "trim_start": "00:00:00",
+   "trim_end": "00:01:00",
+   "key": "P3_termite_tree",
+   "hook": "TERMITES IN YOUR BACKYARD TREE",
+   "subline": "Those mud trails are a highway.",
+   "cta": "BOOK AN INSPECTION",
+   "vo_script": "See these mud trails up the tree? That's termites travelling between the soil and the timber. A colony this close can reach your house. An inspection shows you where they're heading.",
+   "caption": "Found on a recent Brisbane job 🌳 Those grey mud trails are termite leads, and they run between the soil and the timber. A colony in a backyard tree is close enough to reach the house. Get a termite inspection before they find your frame: (07) 3113 9666 #SlugABug #PestControlBrisbane #BrisbaneLife #PestTips",
+   "schedule_date": "2027-01-22",
+   "schedule_time": "18:00:00",
+   "networks": {
+    "facebook": true,
+    "instagram": true,
+    "tiktok": true,
+    "youtube": true,
+    "gbp": false,
+    "linkedin": false
+   }
+  }
+ ]
+}

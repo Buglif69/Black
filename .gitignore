@@ -9,3 +9,9 @@ ugc_pack/pack2/spots/
 *.mp4
 *.zip
 ugc_pack/pack2/*.zip
+ugc_pack/pack3/raw/
+ugc_pack/pack3/src/
+ugc_pack/pack3/build/
+ugc_pack/pack3/final/
+ugc_pack/pack3/spots/
+ugc_pack/pack3/qc_pack3.png
